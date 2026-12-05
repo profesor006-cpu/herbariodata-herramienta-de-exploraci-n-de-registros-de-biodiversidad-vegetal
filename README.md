@@ -94,3 +94,5 @@ Para habilitar el botón **⟳ Sincronizar API**:
 * **Frase exacta:** `"rubus idaeus"`
 * **Exclusión de términos:** `betula -nana`
 * **Filtro por campo específico:** `familia:rosaceae`, `pais:espana`, `rango:species`, `bioregion:mediterraneo`
+
+Antes de compilar se debe instalar: python -m pip install pillow
